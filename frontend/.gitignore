@@ -22,3 +22,23 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+
+# Logs
+*.log
+deploy/asp-compose/logs/
+
+# Certificates
+deploy/asp-compose/certs/
+
+# Python
+__pycache__/
+*.pyc
+venv/
+myenv/

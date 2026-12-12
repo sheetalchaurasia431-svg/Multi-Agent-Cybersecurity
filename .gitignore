@@ -39,3 +39,44 @@ Thumbs.db
 
 .claude/*
 .asp/
+
+# Private keys and certificates
+*.key
+*.pem
+deploy/asp-compose/certs/
+
+# Generated logs
+*.log
+deploy/asp-compose/logs/
+
+# Environment secrets
+.env.*
+!.env.example
+
+# Virtual environments
+venv/
+myenv/
+# Python cache
+__pycache__/
+*.pyc
+
+# Local vector database
+custom_security/chroma_db/
+deploy/asp-compose/custom_security/chroma_db/
+
+# Logs
+*.log
+deploy/asp-compose/logs/
+
+# Private keys
+*.key
+*.pem
+deploy/asp-compose/certs/
+
+# Environment files
+.env.*
+!.env.example
+
+# Virtual environments
+venv/
+myenv/

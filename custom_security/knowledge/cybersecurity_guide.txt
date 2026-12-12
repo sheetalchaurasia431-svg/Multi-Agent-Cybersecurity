@@ -1,0 +1,28 @@
+
+CYBERSECURITY INVESTIGATION GUIDE
+
+1. Repeated Failed Login Attempts
+Multiple failed login attempts from the same source IP may indicate
+a brute-force attempt, password guessing, or a user who has forgotten
+their password.
+
+2. Investigation Steps
+- Review the timestamps of failed login attempts.
+- Check whether a successful login followed the failures.
+- Review the source IP and affected user account.
+- Compare the activity with the user's normal login pattern.
+- Check other available security logs for related events.
+
+3. Severity
+Five or more failed login attempts can be flagged for review by our
+demo detection rule. This threshold is configurable and does not
+prove that an attack occurred.
+
+4. Recommended Response
+Preserve relevant logs and investigate the affected account.
+Follow organizational incident-response procedures before taking
+action. Do not block an IP address solely because of this rule.
+
+5. Evidence and Reporting
+Record the source IP, event timestamps, number of failed attempts,
+any subsequent successful login, and the analyst's findings.

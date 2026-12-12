@@ -41,8 +41,13 @@ def test_llm_provider(config):
     if proxy:
         client_kwargs["proxy"] = proxy
     try:
-        with httpx.Client(**client_kwargs) as client:
-            response = client.post(_chat_completions_url(base_url), headers=headers, json=payload)
+        with httpx.Client(timeout=30, **client_kwargs) as client:
+            response = client.post(
+    _chat_completions_url(base_url),
+    headers=headers,
+    json=payload,
+    timeout=30,
+       )
         if response.is_success:
             data = response.json()
             content = ""
